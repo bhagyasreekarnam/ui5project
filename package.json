@@ -7,6 +7,9 @@
     "start": "ui5 serve -o index.html"
   },
   "devDependencies": {
-    "@ui5/cli": "^4.1.0"
+    "@ui5/cli": "^4.1.0",
+    "ui5-middleware-livereload": "^3.4.0",
+    "ui5-middleware-serveframework": "^3.8.2",
+    "ui5-tooling-transpile": "^3.14.1"
   }
 }
