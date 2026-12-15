@@ -1,0 +1,11 @@
+{
+  "_version": "2.8.0",
+  "sap.app": {
+    "id": "ui5project",
+    "type": "application",
+    "title": "OpenUI5 project Walkthrough",
+    "applicationVersion": {
+      "version": "1.0.0"
+    }
+  }
+}

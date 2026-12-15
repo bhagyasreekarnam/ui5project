@@ -1,0 +1,12 @@
+{
+  "name": "ui5project",
+  "version": "1.0.0",
+  "description": "OpenUI5 project Walkthrough",
+  "private": true,
+  "scripts": {
+    "start": "ui5 serve -o index.html"
+  },
+  "devDependencies": {
+    "@ui5/cli": "^4.1.0"
+  }
+}
