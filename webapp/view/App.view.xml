@@ -1,13 +1,19 @@
 <mvc:View
    controllerName="ui5project.controller.App"
    xmlns="sap.m"
-   xmlns:mvc="sap.ui.core.mvc">
-   <Button
-      text="{i18n>showHelloButtonText}"
-      press=".onShowHello"/>
-    <Input
-      value="{/recipient/name}"
-      description="Hello {/recipient/name}"
-      valueLiveUpdate="true"
-      width="60%"/>  
+   xmlns:mvc="sap.ui.core.mvc"
+   displayBlock="true">
+   <Shell>
+   <App class="myAppDemoWT">
+    <pages>
+     <Page title="{i18n>homePageTitle}">
+      <content>
+      <mvc:XMLView viewName="ui5project.view.HelloPanel"/>
+        
+    
+      </content>
+     </Page>
+    </pages>
+   </App>
+   </Shell>
 </mvc:View>

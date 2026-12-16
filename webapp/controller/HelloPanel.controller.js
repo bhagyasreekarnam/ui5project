@@ -1,0 +1,16 @@
+sap.ui.define(["sap/m/MessageToast", "sap/ui/core/mvc/Controller", "sap/ui/model/json/JSONModel", "sap/ui/model/resource/ResourceModel"], function (MessageToast, Controller, JSONModel, ResourceModel) {
+	"use strict";
+
+	const HelloPanel = Controller.extend("ui5project.controller.HelloPanel", {
+		onShowHello() {
+			// read msg from i18n model
+			const recipient = this.getView()?.getModel()?.getProperty("/recipient/name");
+			const resourceBundle = this.getView()?.getModel("i18n")?.getResourceBundle();
+			const msg = resourceBundle.getText("helloMsg", [recipient]);
+			// show message
+			MessageToast.show(msg);
+		}
+	});
+	;
+	return HelloPanel;
+});
