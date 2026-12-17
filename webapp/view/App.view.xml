@@ -9,6 +9,7 @@
      <Page title="{i18n>homePageTitle}">
       <content>
       <mvc:XMLView viewName="ui5project.view.HelloPanel"/>
+      <mvc:XMLView viewName="ui5project.view.InvoiceList"/>
         
     
       </content>
